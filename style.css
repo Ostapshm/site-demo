@@ -33,4 +33,5 @@ section {
 
 .items-list{
     display: flex;
+    justify-content: space-between;
 }
